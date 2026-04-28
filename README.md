@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Dehan</h1>
+<h1 align="center">Hi 👋, I'm Dehan Kun</h1>
 <h3 align="center">Software Engineering Student from Indonesia 🇮🇩</h3>
 
 <p align="center">
@@ -27,7 +27,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
 </a>
 
-<a href="https://instagram.com/yourinstagram">
+<a href="https://www.instagram.com/dehan_ferdiansah99/">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
 </a>
 </p>
